@@ -1,0 +1,10 @@
+/* Sortable placeholder for ecc_event list */
+#the-list .ui-state-highlight {
+  height: 38px;
+  background: #f0f6fc;
+  border: 1px dashed #0073aa;
+}
+#the-list tr.ui-sortable-helper {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,.15);
+}

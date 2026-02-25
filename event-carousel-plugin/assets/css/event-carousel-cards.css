@@ -1,0 +1,151 @@
+/* =============================
+   Carousel Wrapper
+============================= */
+.ecc-carousel {
+  padding: 40px;
+}
+
+/* =============================
+   Equal Height System (FIX)
+============================= */
+.ecc-carousel .swiper-wrapper {
+  display: flex;
+  align-items: stretch;
+}
+
+.ecc-carousel .swiper-slide {
+  display: flex;
+  height: auto;
+}
+
+/* =============================
+   Card Design
+============================= */
+.ecc-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%; /* ⭐ critical for equal height */
+}
+
+/* =============================
+   Image
+============================= */
+.ecc-image img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+/* =============================
+   Content Layout
+============================= */
+.ecc-content {
+  padding: 22px 20px 24px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* ⭐ fills remaining space */
+}
+
+/* =============================
+   Typography
+============================= */
+.ecc-date {
+  font-size: 26px;
+  font-weight: 800;
+  color: #1f78a8;
+  margin-bottom: 6px;
+}
+
+.ecc-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.ecc-desc {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 18px;
+}
+
+/* =============================
+   CTA Button
+============================= */
+.ecc-btn {
+  margin-top: auto; /* ⭐ anchors to bottom */
+  background: #e6d26a;
+  padding: 12px 22px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.ecc-btn:hover {
+  background: #d4bf55;
+}
+
+/* =============================
+   Swiper Arrows
+============================= */
+.swiper-button-prev,
+.swiper-button-next {
+  color: #1f78a8;
+}
+
+/* Hide arrows by default */
+.ecc-carousel .swiper-button-prev,
+.ecc-carousel .swiper-button-next {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+/* Show arrows on hover */
+.ecc-carousel:hover .swiper-button-prev,
+.ecc-carousel:hover .swiper-button-next {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.ecc-carousel .swiper-button-prev {
+  transform: translateX(-10px);
+}
+
+.ecc-carousel .swiper-button-next {
+  transform: translateX(10px);
+}
+
+.ecc-carousel:hover .swiper-button-prev,
+.ecc-carousel:hover .swiper-button-next {
+  transform: translateX(0);
+}
+
+/* Force hide disabled arrows */
+.ecc-carousel .swiper-button-prev.swiper-button-disabled,
+.ecc-carousel .swiper-button-next.swiper-button-disabled {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+/* =============================
+   Swiper Dots
+============================= */
+.swiper-pagination-bullet {
+  background: #cfcfcf;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #1f78a8;
+}
